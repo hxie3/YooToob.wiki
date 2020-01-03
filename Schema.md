@@ -41,21 +41,9 @@
 |id|integer|not null, primary key|
 |user id|integer|not null, indexed, foreign key|
 |video id|integer|not null, indexed, foreign key|
+|like|boolean||
 |created at| datetime | not null |
 |updated at| datetime | not null |
 * `user id` references `users`
 * `video id` references `videos`
-* index on `user id`
-* index on `video id`
-# dislikes
-|column name| datatype| details|
-|---|:---:|---|
-|id|integer|not null, primary key|
-|user id|integer|not null, indexed, foreign key|
-|video id|integer|not null, indexed, foreign key|
-|created at| datetime | not null |
-|updated at| datetime | not null |
-* `user id` references `users`
-* `video id` references `videos`
-* index on `user id`
-* index on `video id`
+* index on `user id` uniqueness on scope of `video id`
