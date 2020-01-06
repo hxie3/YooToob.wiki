@@ -4,7 +4,7 @@
 ### `users`
 - `GET /api/users/:id` - Fetches User
 - `POST /api/users` - Sign Up
-### `session
+### `session`
 - `POST /api/session` - Sign In
 - `DELETE /api/session` - Sign Out
 ### `videos`
