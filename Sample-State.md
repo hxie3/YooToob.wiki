@@ -66,5 +66,14 @@
       like: false
     }
   }
+  session: {
+    currentUserId: 1
+  },
+  errors: {
+    video: ['Must have a title'],
+    login: ['Incorrect email or password']
+  }
+  ui: {
+  }
 }
 ```
