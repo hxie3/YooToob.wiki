@@ -1,1 +1,32 @@
-Frontend Routes
+Components are organized as below:
+  - `Root`
+    - `App`
+      - `Header`
+      - `SideNav`
+      -  (Main)
+
+`App` has the following routes:
+- `/`
+  - `VideoIndex`
+    - `VideoIndexItem`
+- `/signup`
+  - `SessionForm`
+- `/login`
+  - `SessionForm`
+- `/watch/:videoId`
+  - `VideoShow`
+  - `VideoIndex`
+  - `CommentForm`
+  - `CommentIndex`
+    - `CommentIndexItem`
+- `/upload`
+  - `VideoForm`
+- `/video/:videoId/edit`
+  - `VideoForm`
+- `/channel`
+  - `UserShow`
+  - `VideoIndex`
+    - `VideoIndexItem`
+- `/results/:searchQuery`
+  - `VideoIndex`
+    - `VideoIndexItem`
