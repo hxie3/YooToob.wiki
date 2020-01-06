@@ -1,5 +1,5 @@
 # users
-|column_name     |data type      |details                       |
+|column_name     |data_type      |details                       |
 | -------------- |:-------------:| ---------------------------- |
 |id              |integer        |not null, primary key         |
 |email           |string         |not null, indexed, unique     |
@@ -10,7 +10,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 # videos
-|column_name     |data type      |details                       |
+|column_name     |data_type      |details                       |
 | -------------- |:-------------:|------------------------------|
 |id              |integer        |not null, primary key         |
 |user_id         |integer        |not null, indexed, foreign key|
@@ -23,7 +23,7 @@
 * `user_id` references `users`
 * index on `user_id`
 # comments
-|column_name     |data type      |details                       |
+|column_name     |data_type      |details                       |
 |----------------|:-------------:|------------------------------|
 |id              |integer        |not null, primary key         |
 |author_id       |integer        |not null, indexed, foreign key|
@@ -36,7 +36,7 @@
 * index on `author_id`
 * index on `video_id`
 # likes
-|column_name     |data type      |details                       |
+|column_name     |data_type      |details                       |
 |----------------|:-------------:|------------------------------|
 |id              |integer        |not null, primary key         |
 |user_id         |integer        |not null, indexed, foreign key|
