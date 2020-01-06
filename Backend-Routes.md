@@ -20,4 +20,4 @@
 ### `likes`
 - `POST /api/video/:video_id/likes` - Like/Dislike a video
 - `PATCH /api/likes/:id` - Like/Dislike to Dislike/Like
-- `DELETE /api/likes/:id` - Unlike/Undislike a video
+- `DELETE /api/likes/:id` - Remove Like/Dislike from a video
