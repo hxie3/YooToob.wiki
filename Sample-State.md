@@ -35,6 +35,7 @@
         dislikes: 0,
         publishDate: 'February 19, 2020'
         userId: '2'
+      }
     }
   }
 }
