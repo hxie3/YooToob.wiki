@@ -33,7 +33,7 @@
         views: 1000000,
         likes: 1000000,
         dislikes: 0,
-        publishDate: 'February 19, 2020'
+        publishDate: 'February 19, 2020',
         userId: '2'
       }
     }
