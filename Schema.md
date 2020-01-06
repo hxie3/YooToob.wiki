@@ -18,6 +18,7 @@
 |user_id         |integer        |not null, indexed, foreign key|
 |title           |string         |not null                      |
 |description     |string         |not null                      |
+|views           |integer        |not null, default: 0          |
 |published_at    |datetime       |                              |
 |created_at      |datetime       |not null                      |
 |updated_at      |datetime       |not null                      |
