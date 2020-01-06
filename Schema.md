@@ -18,7 +18,6 @@
 |user_id         |integer        |not null, indexed, foreign key|
 |title           |string         |not null                      |
 |description     |string         |not null                      |
-|thumbnail       |string         |not null                      |
 |published_at    |datetime       |                              |
 |created_at      |datetime       |not null                      |
 |updated_at      |datetime       |not null                      |
