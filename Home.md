@@ -1,7 +1,7 @@
 Welcome to the YouToob wiki!
 
 [YouToob Live](#)
-- [Schema](#)
+- [Schema](https://github.com/hxie3/YouToob/wiki/Schema)
 - [Sample State](#)
 - [Front End Routes](#)
 - [Back End Routes](#)
