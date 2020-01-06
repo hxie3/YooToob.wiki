@@ -1,49 +1,49 @@
 # users
-| column name   | datatype      |details|
-| ------------- |:-------------:| ----- |
-|id|integer|not null, primary key|
-| email      | string        | not null, indexed, unique |
-| password digest      | string |   not null |
-| session token | string      |    not null, indexed, unique |
-| created at | datetime | not null |
-| updated at | datetime | not null |
+|column_name     |data type      |details                       |
+| -------------- |:-------------:| ---------------------------- |
+|id              |integer        |not null, primary key         |
+|email           |string         |not null, indexed, unique     |
+|password_digest |string         |not null                      | 
+|session_token   |string         |not null, indexed, unique     |
+|created_at      |datetime       |not null                      |
+|updated_at      |datetime       |not null                      |
 * index on `email, unique: true`
-* index on `session token, unique: true`
+* index on `session_token, unique: true`
 # videos
-|column name| datatype| details|
-| --- |:---:|---|
-|id|integer|not null, primary key|
-|user id|integer|not null, indexed, foreign key|
-|title|string|not null|
-|description|string|not null|
-|thumbnail|string|not null|
-|published at| datetime | |
-|created at| datetime | not null |
-|updated at| datetime | not null |
-* `user id` references `users`
-* index on `user id`
+|column_name     |data type      |details                       |
+| -------------- |:-------------:|------------------------------|
+|id              |integer        |not null, primary key         |
+|user_id         |integer        |not null, indexed, foreign key|
+|title           |string         |not null                      |
+|description     |string         |not null                      |
+|thumbnail       |string         |not null                      |
+|published_at    |datetime       |                              |
+|created_at      |datetime       |not null                      |
+|updated_at      |datetime       |not null                      |
+* `user_id` references `users`
+* index on `user_id`
 # comments
-|column name| datatype| details|
-|---|:---:|---|
-|id|integer|not null, primary key|
-|author id|integer|not null, indexed, foreign key|
-|video id|integer|not null, indexed, foreign key|
-|body|string|not null|
-|created at| datetime | not null |
-|updated at| datetime | not null |
-* `author id` references `users`
-* `video id` references `videos`
-* index on `author id`
-* index on `video id`
+|column_name     |data type      |details                       |
+|----------------|:-------------:|------------------------------|
+|id              |integer        |not null, primary key         |
+|author_id       |integer        |not null, indexed, foreign key|
+|video_id        |integer        |not null, indexed, foreign key|
+|body            |string         |not null                      |
+|created_at      |datetime       |not null                      |
+|updated_at      |datetime       |not null                      |
+* `author_id` references `users`
+* `video_id` references `videos`
+* index on `author_id`
+* index on `video_id`
 # likes
-|column name| datatype| details|
-|---|:---:|---|
-|id|integer|not null, primary key|
-|user id|integer|not null, indexed, foreign key|
-|video id|integer|not null, indexed, foreign key|
-|like|boolean||
-|created at| datetime | not null |
-|updated at| datetime | not null |
-* `user id` references `users`
-* `video id` references `videos`
-* index on `user id` uniqueness on scope of `video id`
+|column_name     |data type      |details                       |
+|----------------|:-------------:|------------------------------|
+|id              |integer        |not null, primary key         |
+|user_id         |integer        |not null, indexed, foreign key|
+|video_id        |integer        |not null, indexed, foreign key|
+|like            |boolean        |                              |
+|created_at      |datetime       |not null                      |
+|updated_at      |datetime       |not null                      |
+* `user_id` references `users`
+* `video_id` references `videos`
+* index on `user_id` uniqueness on scope of `video_id`
