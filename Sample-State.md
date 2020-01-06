@@ -37,6 +37,34 @@
         userId: '2'
       }
     }
+  },
+  comments: {
+    1: {
+      id: 1,
+      author_id: 1,
+      video_id: 1,
+      body: 'There are no pathetic cards in my deck Kaiba'
+    },
+    2: {
+      id: 2,
+      author_id: 2,
+      video_id: 2,
+      body: 'Purchase merch now at www.KaibaCorp.com!'
+    }
+  },
+  likes: {
+    1: {
+      id: 1,
+      user_id: 1,
+      video_id: 1,
+      like: true
+    },
+    2: {
+      id: 2,
+      user_id: 2,
+      video_id: 1,
+      like: false
+    }
   }
 }
 ```
