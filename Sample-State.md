@@ -5,13 +5,11 @@
       1: {
         id: 1,
         username: 'Yugi',
-        email: 'heartofthecards@gmail.com',
         uploadedVideos: [1]
       },
       2: {
         id:2,
         username: 'Kaiba',
-        email: 'ihavemoney@gmail.com',
         uploadedVideos: [2]
       }
     },
