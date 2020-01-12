@@ -5,11 +5,13 @@
       1: {
         id: 1,
         username: 'Yugi',
+        profilePicture: 'url',
         uploadedVideos: [1]
       },
       2: {
         id:2,
         username: 'Kaiba',
+        profilePicture: 'url',
         uploadedVideos: [2]
       }
     },
