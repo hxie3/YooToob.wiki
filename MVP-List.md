@@ -8,16 +8,17 @@ _YouToob_ is a _YouTube_ clone that allows users to upload videos. Videos will b
   - Like/Dislike a video
   - Upload a video
   - Comment on a video
-### **3. Videos (1/10/2020, 6 days)**
+### **3. Videos (1/10/2020, 10 days)**
 - Logged in users can upload, edit, and delete their own videos
 - Videos are available for any user to playback
 - Video is displayed on show page
-### **4. Likes/Dislikes for Videos (Work In Progress)**
-- Logged in users can like/dislike a video
-- Total likes and dislikes will be displayed on the video
-### **5. Comments (Work In Progress)**
+Project was put on pause and resumed on 2/29/20
+### **4. Comments (2/29/20, 7 days)**
 - Logged in users can comment on videos through video show page
 - Comments can be created, edited, and deleted by the owner
-### **6. Search (Work In Progress)**
+### **5. Likes/Dislikes for Videos and Comments (3/6/20 - 1 day)**
+- Logged in users can like/dislike a video
+- Total likes and dislikes will be displayed on the video
+### **6. Search (3/7/20 - 4 days)**
 - Any user can search to query videos
 ### **7. Production README (1/17/2020, 0.5 Days)**
