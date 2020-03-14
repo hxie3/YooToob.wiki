@@ -8,7 +8,7 @@ _YouToob_ is a _YouTube_ clone that allows users to upload videos. Videos will b
   - Like/Dislike a video
   - Upload a video
   - Comment on a video
-### **3. Videos (Work In Progress)**
+### **3. Videos (1/10/2020, 6 days)**
 - Logged in users can upload, edit, and delete their own videos
 - Videos are available for any user to playback
 - Video is displayed on show page
