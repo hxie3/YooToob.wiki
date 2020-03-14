@@ -26,12 +26,12 @@
 |column_name     |data_type      |details                       |
 |----------------|:-------------:|------------------------------|
 |id              |integer        |not null, primary key         |
-|author_id       |integer        |not null, indexed, foreign key|
+|user_id         |integer        |not null, indexed, foreign key|
 |video_id        |integer        |not null, indexed, foreign key|
 |body            |string         |not null                      |
 |created_at      |datetime       |not null                      |
 |updated_at      |datetime       |not null                      |
-* `author_id` references `users`
+* `user_id` references `users`
 * `video_id` references `videos`
 * index on `author_id`
 * index on `video_id`
@@ -40,10 +40,11 @@
 |----------------|:-------------:|------------------------------|
 |id              |integer        |not null, primary key         |
 |user_id         |integer        |not null, indexed, foreign key|
-|video_id        |integer        |not null, indexed, foreign key|
-|like            |boolean        |not null                      |
+|likeable_id     |integer        |not null, indexed, foreign key|
+|likeable_type   |string         |not null                      |
+|liked           |boolean        |not null                      |
 |created_at      |datetime       |not null                      |
 |updated_at      |datetime       |not null                      |
 * `user_id` references `users`
 * `video_id` references `videos`
-* index on `user_id` uniqueness on scope of `video_id`
+* index on `user_id` uniqueness on scope of `likeable_id` and `likeable_type`
